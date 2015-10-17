@@ -1,4 +1,4 @@
-Welcome to the leaflet-layers-tree-plugin wiki!
+Welcome to the leaflet-layer-tree-plugin wiki!
 
 Basic Example:
 
