@@ -3,7 +3,8 @@ Leafet.LayerTreePlugin
 This plugin for Leaflet allows to switch layers on and off, structure them in a tree-like way
 
 The list of layers to be displayed can be provided as a JavaScript object where each layer may look like as follows:
-```{
+```
+{
     "code": "osm",
     "name": "OpenStreetMap",
     "active": true,
@@ -15,7 +16,8 @@ The list of layers to be displayed can be provided as a JavaScript object where 
     "params": {
         "url": "http://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
     }
-}```
+}
+```
 
 Basic Example: <https://github.com/bambrikii/leaflet-layer-tree-plugin/blob/master/examples/basic-example.htm>
 
